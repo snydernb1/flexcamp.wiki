@@ -3,7 +3,7 @@
 
 ## DB Schema
 
-![database-schema](https://imgur.com/78NqGic.jpg)
+![database-schema](https://imgur.com/8vPOIXX.jpg)
 
 ## Backend Routes
 
