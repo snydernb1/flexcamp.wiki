@@ -2,20 +2,20 @@
 
 ## Sign Up / Login page
 
-[img01]: https://drive.google.com/file/d/1U8DkFkqbklNr6bEY6uTs8-Zj1joGAtWk/view?usp=drive_link
+![img01](https://imgur.com/cWgfbYg.jpg)
 
 ## Home Page
 
-![img02](imgs/home-page.jpg)
+![img02](https://imgur.com/Z2YXYJD.jpg)
 
 ## Create / Edit Exercise
 
-![img03](imgs/create-exercise-userbutton.jpg)
+![img03](https://imgur.com/2Q3zRyJ.jpg)
 
 ## Create / Edit Workout
 
-![img04](imgs/edit-create-workout.jpg)
+![img04](https://imgur.com/GFzVxU1.jpg)
 
 ## Mobile Screen View
 
-![img05](imgs/phone-view.jpg)
+![img05](https://imgur.com/koFSwdQ.jpg)
